@@ -1,0 +1,56 @@
+
+============================
+  NEWS CLASSIFICATION RESULTS
+============================
+
+Dataset : AG News (Kaggle) - 120,000 articles
+Classes : World | Sports | Business | Sci/Tech
+
+----------------------------
+  MODEL COMPARISON
+----------------------------
+=======================================================
+  MODEL COMPARISON RESULTS
+=======================================================
+  MODEL                       ACCURACY      TIME
+-------------------------------------------------------
+  Linear SVM                    92.28%     1.6s  <- BEST
+  Logistic Regression           92.20%     3.5s
+  SGD Classifier                91.69%     0.1s
+  Naive Bayes                   91.24%     0.1s
+  Passive Aggressive            90.05%     0.3s
+=======================================================
+
+  Best Model Selected: Linear SVM
+  Saved to: models/news_classifier.pkl
+
+----------------------------
+  BEST MODEL PERFORMANCE
+----------------------------
+Model         : LinearSVC
+Test Accuracy : 0.9228 (92.28%)
+
+----------------------------
+  CLASSIFICATION REPORT
+----------------------------
+              precision    recall  f1-score   support
+
+    Business       0.90      0.90      0.90      6000
+    Sci/Tech       0.90      0.90      0.90      6000
+      Sports       0.96      0.98      0.97      6000
+       World       0.93      0.91      0.92      6000
+
+    accuracy                           0.92     24000
+   macro avg       0.92      0.92      0.92     24000
+weighted avg       0.92      0.92      0.92     24000
+
+----------------------------
+  CONFUSION MATRIX
+----------------------------
+Rows = Actual | Columns = Predicted
+
+            Business    Sci/Tech      Sports       World
+  Business        5380         410          49         161
+  Sci/Tech         374        5428          43         155
+    Sports          22          21        5887          70
+     World         232         176         139        5453

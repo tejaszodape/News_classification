@@ -1,0 +1,14 @@
+=======================================================
+  MODEL COMPARISON RESULTS
+=======================================================
+  MODEL                       ACCURACY      TIME
+-------------------------------------------------------
+  Linear SVM                    92.28%     1.6s  <- BEST
+  Logistic Regression           92.20%     3.5s
+  SGD Classifier                91.69%     0.1s
+  Naive Bayes                   91.24%     0.1s
+  Passive Aggressive            90.05%     0.3s
+=======================================================
+
+  Best Model Selected: Linear SVM
+  Saved to: models/news_classifier.pkl
